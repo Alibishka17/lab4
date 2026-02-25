@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Result Page</title>
+</head>
+<body>
+<h2>Submission Successful!</h2>
+<p>Here is the data you submitted:</p>
+
+<ul>
+    <li><strong>Name:</strong> <span th:text="${savedUser.name}">User Name</span></li>
+    <li><strong>Message:</strong> <span th:text="${savedUser.message}">The Message</span></li>
+</ul>
+
+<a th:href="@{/}">Go Back Home</a>
+</body>
+</html>

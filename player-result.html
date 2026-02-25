@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Успешно</title>
+</head>
+<body>
+<h2>Футболист добавлен!</h2>
+
+<ul>
+    <li><strong>Имя:</strong> <span th:text="${savedPlayer.name}"></span></li>
+    <li><strong>Клуб:</strong> <span th:text="${savedPlayer.club}"></span></li>
+    <li><strong>Позиция:</strong> <span th:text="${savedPlayer.position}"></span></li>
+</ul>
+
+<br>
+<a th:href="@{/add-player}">Добавить еще одного футболиста</a>
+</body>
+</html>

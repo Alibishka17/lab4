@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Добавить футболиста</title>
+</head>
+<body>
+<h2>Внесите данные о футболисте</h2>
+
+<form th:action="@{/save-player}" th:object="${player}" method="post">
+    <p>
+        Имя: <input type="text" th:field="*{name}" required />
+    </p>
+    <p>
+        Клуб: <input type="text" th:field="*{club}" required />
+    </p>
+    <p>
+        Позиция: <input type="text" th:field="*{position}" required />
+    </p>
+    <button type="submit">Сохранить игрока</button>
+</form>
+</body>
+</html>
